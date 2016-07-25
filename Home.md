@@ -1,1 +1,4 @@
-Welcome to the Hohoema wiki!
+Hohoemaのウィキにようこそ！
+
+右のサイドバーからページを選んでね
+
