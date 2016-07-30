@@ -7,18 +7,29 @@ ARM端末にHohoemaのパッケージを自主インストールするのは、�
 また正常に動作するかもわかりませんので、その点ご了承の上でご協力いただければ幸いです。
 
 
+#### フィードバックのお願い
+「インストール手順の修正」や「端末へのインストール後の動作」などのフィードバックをいただける場合には 
+
+* twitter: [@tor4kichi](https://twitter.com/tor4kichi)
+* mail: tor4kichi@hotmail.com （クリックするとメーラーが開きます）
+* github: [#157 Win10 ARM端末への対応](https://github.com/tor4kichi/Hohoema/issues/157) （要githubアカウント）
+
+のいずれかにまでご連絡ください。なおgithub以外からいただいた内容は、共有と整理のために [#157 Win10 ARM端末への対応](https://github.com/tor4kichi/Hohoema/issues/157) にtor4kichiが代理で投稿する場合があります。（代理投稿の場合は連絡先は伏せます）
 
 ## インストール手順
 
+※ 以下の手順は出来る限り調べて書いていますが、実機がないため正しくない内容を書いているかもしれません。修正が必要な箇所がありましたらご連絡いただけると助かります。
+
 ### PC側の準備
-1. Windows 10 のデスクトップPC（ホストPC）とインストールしたいWindows 10 Mobile 端末を用意します
-* PCからモバイル端末にアプリパッケージをインストールするツールを利用するために、**デスクトップPC**に [Windows 10 SDK](https://developer.microsoft.com/ja-jp/windows/downloads/windows-10-sdk) を導入します
-* Hohoemaの[リリースページ](https://github.com/tor4kichi/Hohoema/releases)からARM端末向けのパッケージをダウンロードします
+1. **デスクトップPC**に [Windows 10 SDK](https://developer.microsoft.com/ja-jp/windows/downloads/windows-10-sdk) を導入します（PCからモバイル端末にアプリパッケージをインストールするツールを利用するために必要になります）
+* Hohoemaの[リリースページ](https://github.com/tor4kichi/Hohoema/releases)からARM端末向けのパッケージ(例: NicoPlayerHohoema_0.2.1.0_Test.zip )をダウンロードします
 
 
 ### モバイル側の準備
-1. Win10M端末にアプリの証明書をインストールします（各パッケージのリリースページを確認してください）
+1. Win10M端末にアプリの証明書(例: NicoPlayerHohoema_0.2.1.0_arm.cer )をインストールします（[リリースページ](https://github.com/tor4kichi/Hohoema/releases)
 
+（証明書インストールの詳細な方法は未確認です）
+（「Win10M端末への証明書のインストール方法」についてフィードバック頂けると助かります）
 
 ### インストール
 1. デスクトップPCにWin10M端末をUSB接続します（または両端末を同一サブネットのネットワークに接続でも可）
