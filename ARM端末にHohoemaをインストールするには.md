@@ -14,7 +14,7 @@ ARM端末にHohoemaのパッケージを自主インストールするのは、�
 * mail: tor4kichi@hotmail.com （クリックするとメーラーが開きます）
 * github: [#157 Win10 ARM端末への対応](https://github.com/tor4kichi/Hohoema/issues/157) （要githubアカウント）
 
-のいずれかにまでご連絡ください。なおgithub以外からいただいた内容は、共有と整理のために [#157 Win10 ARM端末への対応](https://github.com/tor4kichi/Hohoema/issues/157) にtor4kichiが代理で投稿する場合があります。（代理投稿の場合は連絡先は伏せます）
+のいずれかにまでご連絡ください。なおgithub以外からいただいた内容は、共有と整理のために [#157 Win10 ARM端末への対応](https://github.com/tor4kichi/Hohoema/issues/157) にtor4kichiが代理で投稿する場合があります。
 
 ## インストール手順
 
