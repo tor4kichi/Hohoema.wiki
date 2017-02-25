@@ -59,6 +59,29 @@ Hohoemaでは、ユーザーがログインしているWindows10上のアカウ�
 
 ローミングデータで共通利用する情報にはユーザーから入力されたニコニコ動画アカウントの情報は常に含まれません。
 
+## テスター登録によるメールアドレスの収集について
+
+Hohoemaでは下記リンクのGoogleフォームからテスターの登録を受け付けています。
+
+https://docs.google.com/forms/d/e/1FAIpQLSdAEtkYSvxXf4mCbk_sQVVsG0MY-mYiC74fyG_lODv-QUDMqw/viewform
+
+このテスター登録フォームから受け取ったメールアドレスは以下の目的にのみ使用します。
+
+* Hohoemaの[UWP パッケージフライト](https://docs.microsoft.com/ja-jp/windows/uwp/publish/package-flights)への利用登録
+
+メールアドレスがパッケージフライトに登録されることで、Microsoftから通知が送られる可能性があります。
+
+
+
+**テスター登録の解除**は登録完了時に送付されるメールにある解除用リンクへアクセスしてください。
+（問題が発生して解除用リンクが利用出来ない場合は、 tor4kichi@hotmail.com までご連絡ください）
+
+
+
+
+
+
+以上
 
 Hohoema開発者: 東浦 貴一 tor4kichi
 
