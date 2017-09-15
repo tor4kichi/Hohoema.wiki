@@ -21,6 +21,7 @@ Hohoema上でTwitterの連携を行っていた場合には、資格情報マネ
 
 右側の下向き矢印を押して、詳細情報を表示して、「保存した人」が「Hohoema」となっていることを確認し、その下側にある「削除」を押すことで差資格情報の削除が完了します。
 
+![<画像>HohoemaのTwitterのWeb連携情報を削除する方法](images/account-auth-info-how-to-remove.jpg)
 
 
 
