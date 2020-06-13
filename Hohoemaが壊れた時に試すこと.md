@@ -1,5 +1,6 @@
 * アプリの再起動
 * OSの再起動
+  * 電源メニューからの「再起動」を選択すること（「シャットダウン」では起動後の状態がリセットされないことがあるため）
   * XboxOneの場合は https://support.xbox.com/ja-jp/xbox-one/console/power-cycle-console
 * アプリのリセット（または再インストール）
   * 設定アプリから「アプリと機能」→ Hohoema を選択 → 「詳細オプション」 → 「リセット」を選択
