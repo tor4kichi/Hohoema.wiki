@@ -1,6 +1,6 @@
 抜けがあるかもしれないけど、頑張って。
 
-1. VisualStudio 2019 をインストール（インストール構成の.vsconfigを記載してます）
+* VisualStudio 2019 をインストール（インストール構成の下の方に記載してます）
 * github.com/tor4kichi/Hohoemaのプロジェクトをローカルにクローン
 * github.com/tor4kichi/OpenNiconico2 のプロジェクトをDLして、Hohoema.slnと同じフォルダに配置する
 * Hohoemaプロジェクトを開いてtor4kichi/OpenNiconico2への参照を追加
@@ -12,7 +12,7 @@
 
 -----------------
 
-.vsconfigは以下の通り
+インストール構成（.vsconfig）は以下の通り
 ``` 
 {
   "version": "1.0",
