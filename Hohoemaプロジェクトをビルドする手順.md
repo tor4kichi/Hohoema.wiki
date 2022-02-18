@@ -1,5 +1,6 @@
 * VisualStudio 2022 をインストール（インストール構成の下の方に記載してます）
 * github.com/tor4kichi/Hohoemaのプロジェクトをローカルにクローン
+* github.com/tor4kichi/NiconicoToolkit のプロジェクトをDLしてHohoemaプロジェクトから参照が通るようにする
 * Hohoemaプロジェクト /Assets/xbox_encrypt_key.txt を作成して任意の任意の暗号化用文字列を記入（ビルドアクションを「コンテンツ」に指定）
   * 実装は Hohoema.Models.Domain.Helpers.AccountManager を参照のこと
   * 当該ファイルをバージョン管理に含めないように注意
