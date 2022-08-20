@@ -30,6 +30,26 @@
 ## フレームワークの再インストール
   * https://blog.s.kbachaun.com/view/54 の「フレームワークの再インストール」を参照のこと
 
+（適宜「ストア」の部分を「Hohoema」に置き換えて読んでください。）
+
+> フレームワークの再インストール
+> 
+> まれに、フレームワークのインストール情報が壊れることによって、ストア等が起動できなくなることがある。その場合は、フレームワークを再インストールする必要がある。再インストールの手順を以下に示す。
+> 
+> まずは、ストアの再インストールを行ったコマンドプロンプト(PowerShell)で、以下のコマンドを実行する。
+> 
+> `Get-AppXPackage |Where-Object {$_.IsFramework -eq $true} | Foreach {Add-AppxPackage -DisableDevelopmentMode -Register "$($_.InstallLocation)\AppXManifest.xml"}`
+> 
+> 処理にはしばらく時間がかかるが、完了するまで待機する。完了後、ストアを起動する。フレームワークのインストール情報が壊れただけの場合は、通常はこれで復旧する。これで復旧しない場合は、以下の手順を実行する。
+> 
+> スタート画面またはスタートメニューで"PowerShell"を検索し、PowerShellを右クリックして[管理者として実行]を行う。この際、右クリックしてもメニューが開かない場合は[アプリ]を選択した後でPowerShellを右クリック統すればメニューが表示される。
+> 
+> 次に、以下のコマンドを実行する。
+> 
+> `Get-AppXPackage -AllUsers |Where-Object {$_.IsFramework -eq $true} | Foreach {Add-AppxPackage -DisableDevelopmentMode -Register "$($_.InstallLocation)\AppXManifest.xml"}`
+> 
+> 同様に時間がかかるが、完了まで待機する。完了後、ストアを起動する。
+
 ## グラフィックドライバの更新（または正常動作していたバージョンへのリストア）
 
 ## オーディオ関連のドライバを確認
