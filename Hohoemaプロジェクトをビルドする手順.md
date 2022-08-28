@@ -5,6 +5,10 @@
   * 実装は Hohoema.Models.Domain.Helpers.AccountManager を参照のこと
   * 当該ファイルをバージョン管理に含めないように注意
 * VSにMSアカウントでログイン。Hohoemaプロジェクトを右クリック→ 公開 → アプリケーションをストアと関連付ける を実行してストア用のアプリIDを同期
+* [XTSSharp.NetStandard.1.0.0.nupkg](https://1drv.ms/u/s!ArCfhlzs9aAlgpEFbyYLQ30hBwSCYQ?e=bFi8lz)  をビルドマシンのローカルフォルダに配置
+  * Visual Studioの「ツール」→「nuget パッケージマネージャ」→「パッケージマネージャの設定」→「（左タブから）パッケージソース」から上記nugetファイルを配置したフォルダをパッケージソースに追加する
+  * Hohoema.Modelsプロジェクトの「Nugetパッケージの管理」を開いて、右上のパッケージソースをローカルフォルダに変更した上で`XTSSharp.NetStandard`を追加する
+  * [ソースコードはこちら（zipをDL）](https://1drv.ms/u/s!ArCfhlzs9aAlgpEGjatGjVTX7v_XtA)
 
 -----------------
 
